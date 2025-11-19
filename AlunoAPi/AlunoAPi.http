@@ -1,0 +1,6 @@
+@AlunoAPi_HostAddress = http://localhost:5293
+
+GET {{AlunoAPi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

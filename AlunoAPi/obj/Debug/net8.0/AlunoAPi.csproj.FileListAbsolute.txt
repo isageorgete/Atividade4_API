@@ -1,0 +1,9 @@
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.csproj.AssemblyReference.cache
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.AssemblyInfoInputs.cache
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.AssemblyInfo.cs
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.csproj.CoreCompileInputs.cache
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\willi\source\repos\AlunoAPi\AlunoAPi\obj\Debug\net8.0\AlunoAPi.sourcelink.json
